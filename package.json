@@ -1,0 +1,46 @@
+{
+  "name": "agent-ml-skills",
+  "version": "0.1.0",
+  "description": "Production-grade Machine Learning, Data Science & MLOps skills for AI coding agents (Codex, Claude Code, Cursor, OpenCode).",
+  "type": "module",
+  "bin": {
+    "agent-ml-skills": "./install.mjs"
+  },
+  "scripts": {
+    "validate": "node scripts/validate-skills.mjs",
+    "install-skills": "node install.mjs"
+  },
+  "keywords": [
+    "ai-agents",
+    "agent-skills",
+    "skills",
+    "codex",
+    "claude-code",
+    "cursor",
+    "opencode",
+    "machine-learning",
+    "data-science",
+    "mlops",
+    "pytorch",
+    "scikit-learn",
+    "llm"
+  ],
+  "author": "Param Bhavsar (@param087)",
+  "license": "MIT",
+  "homepage": "https://github.com/param087/agent-ml-skills#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/param087/agent-ml-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/param087/agent-ml-skills/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "install.mjs",
+    "skills/",
+    "scripts/"
+  ]
+}
